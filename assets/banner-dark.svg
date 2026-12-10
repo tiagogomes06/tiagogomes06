@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 214" width="1200" height="214" role="img" aria-label="Tiago Gomes. Founder of Tuga Army, maker of CrabbyScreen, CTO at Duplo Efeito. Based in Porto, available for work.">
+  <style>
+    text { font-family: Inter, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+    .name { font-weight: 900; font-size: 172px; }
+    .meta { font-weight: 500; font-size: 17px; }
+    .slab { animation: wipe .9s cubic-bezier(.7,0,.2,1) both; transform-origin: 0 0; }
+    .rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) .45s both; }
+    .fade { animation: fade .6s ease-out 1s both; }
+    @keyframes wipe { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+    @keyframes rise { from { transform: translateY(160px) } to { transform: translateY(0) } }
+    @keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+
+  </style>
+  <clipPath id="c"><rect width="1200" height="152"/></clipPath>
+  <rect class="slab" width="1200" height="152" fill="#f5f5f5"/>
+  <g clip-path="url(#c)">
+    <text class="name rise" x="14" y="138" textLength="1172" lengthAdjust="spacingAndGlyphs" fill="#0a0a0a">TIAGO GOMES</text>
+  </g>
+  <g class="meta fade" fill="#9a9a9a">
+    <text x="2" y="192">Founder, Tuga Army</text>
+    <text x="322" y="192">Maker, CrabbyScreen</text>
+    <text x="642" y="192">CTO, Duplo Efeito</text>
+    <text x="1198" y="192" text-anchor="end">Based in Porto · Available for work</text>
+    <circle cx="902" cy="186" r="4" fill="#2fbf71"/>
+  </g>
+</svg>
